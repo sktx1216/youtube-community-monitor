@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T15:15:06.404670+00:00",
+  "updated_at": "2026-12-02T15:00:46.859746+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/post/UgkxUw_uI5CI2VxIPKJaZf5HNW8N5_aUwDz7",
+      "game": "스타레일",
+      "codes": [
+        "7B4VU9SSYEVT"
+      ],
+      "links": [
+        "https://hsr.hoyoverse.com/gift?code=7B4VU9SSYEVT"
+      ],
+      "post_url": "https://www.youtube.com/post/UgkxUw_uI5CI2VxIPKJaZf5HNW8N5_aUwDz7",
+      "text": "[스타레일] 50성옥 리딤코드\n🔸7B4VU9SSYEVT https://hsr.hoyoverse.com/gift?code=7B4VU9SSYEVT\n✔원신, 스타레일, 젠레스 리딤코드 이벤트 소식은 흐구구구 채널 구독! - 커뮤니티 탭에서 확인!",
+      "published_at": "2026-12-02T11:52:05.978362+00:00",
+      "detected_at": "2026-12-02T15:00:46.859711+00:00",
+      "redeemed": false,
+      "redeemed_at": null
+    },
     {
       "id": "https://www.youtube.com/post/UgkxTRPk14XdBoRM9D3lV5tOBxW4-GP6X63z",
       "game": "원신",
