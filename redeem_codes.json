@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T02:49:39.105604+00:00",
+  "updated_at": "2026-12-05T11:40:33.961563+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/post/UgkxzDgfGnJdtWbQWTLL3V865eFNEA6QYn1R",
+      "game": "원신",
+      "codes": [
+        "ANASTASYA"
+      ],
+      "links": [
+        "https://genshin.hoyoverse.com/ko/gift?code=ANASTASYA"
+      ],
+      "post_url": "https://www.youtube.com/post/UgkxzDgfGnJdtWbQWTLL3V865eFNEA6QYn1R",
+      "text": "[원신] 어허! 귀한 육성재료\n🔹ANASTASYA https://genshin.hoyoverse.com/ko/gift?code=ANASTASYA\n✔원신, 스타레일, 젠레스 리딤코드 이벤트 소식은 흐구구구 채널 구독! - 커뮤니티 탭에서 확인!",
+      "published_at": "2026-12-05T03:14:48.616804+00:00",
+      "detected_at": "2026-12-05T11:40:33.961501+00:00",
+      "redeemed": false,
+      "redeemed_at": null
+    },
     {
       "id": "https://www.youtube.com/post/UgkxH372_d95JUibRgjJJm_6rO75H1LzJnI6",
       "game": "원신",
