@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T20:19:50.505625+00:00",
+  "updated_at": "2026-12-10T09:17:20.165261+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/post/Ugkx9XpghXvJnBIhzLEpmLY1D6h6GC82y6MJ",
+      "game": "원신",
+      "codes": [
+        "GS73XOQOTQ"
+      ],
+      "links": [
+        "https://genshin.hoyoverse.com/ko/gift?code=GS73XOQOTQ"
+      ],
+      "post_url": "https://www.youtube.com/post/Ugkx9XpghXvJnBIhzLEpmLY1D6h6GC82y6MJ",
+      "text": "[원신] 진귀한 고오급 찌꺼기\n🔸GS73XOQOTQ https://genshin.hoyoverse.com/ko/gift?code=GS73XOQOTQ\n✔원신, 스타레일, 젠레스 리딤코드 이벤트 소식은 흐구구구 채널 구독! - 커뮤니티 탭에서 확인!",
+      "published_at": "2026-12-10T05:37:16.908920+00:00",
+      "detected_at": "2026-12-10T09:17:20.165201+00:00",
+      "redeemed": false,
+      "redeemed_at": null
+    },
     {
       "id": "https://www.youtube.com/post/UgkxzDgfGnJdtWbQWTLL3V865eFNEA6QYn1R",
       "game": "원신",
