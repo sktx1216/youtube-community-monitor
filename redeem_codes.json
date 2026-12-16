@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-15T11:55:04.259891+00:00",
+  "updated_at": "2026-12-16T05:45:52.436276+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/post/UgkxL4P90fcwxzmUgv8vg_u3Zug9fX912lCr",
+      "game": "원신",
+      "codes": [
+        "TSARITSASCALLTOARMS",
+        "AMONGSNEZHNAYA"
+      ],
+      "links": [
+        "https://genshin.hoyoverse.com/ko/gift?code=TSARITSASCALLTOARMS",
+        "https://genshin.hoyoverse.com/ko/gift?code=AMONGSNEZHNAYA",
+        "https://hoyo.link/EfE7TFlnO?m_code=GAASQ355DN"
+      ],
+      "post_url": "https://www.youtube.com/post/UgkxL4P90fcwxzmUgv8vg_u3Zug9fX912lCr",
+      "text": "[원신] 아이고 달달하다 (+추가 찌꺼기, 웹이벤트)\n🔸TSARITSASCALLTOARMS https://genshin.hoyoverse.com/ko/gift?code=TSARITSASCALLTOARMS\n🔹AMONGSNEZHNAYA https://genshin.hoyoverse.com/ko/gift?code=AMONGSNEZHNAYA\n🔸웹이벤트 https://hoyo.link/EfE7TFlnO?m_code=GAASQ355DN\n✔원신, 스타레일, 젠레스 리딤코드 이벤트 소식은 흐구구구 채널 구독! - 커뮤니티 탭에서 확인!",
+      "published_at": "2026-12-16T03:35:38.171180+00:00",
+      "detected_at": "2026-12-16T05:45:52.436199+00:00",
+      "redeemed": false,
+      "redeemed_at": null
+    },
     {
       "id": "https://www.youtube.com/post/UgkxxnlZ8NHMkXbA-NzYRnyaLRwSVYLVgr_I",
       "game": "스타레일",
