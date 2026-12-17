@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T05:18:54.281373+00:00",
+  "updated_at": "2026-12-17T12:42:29.879794+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/post/UgkxuYE3KfbfSfFgzYIXnkp-KPMmmLggc-y3",
+      "game": "원신",
+      "codes": [
+        "ULBBS93Q1I7R"
+      ],
+      "links": [
+        "https://genshin.hoyoverse.com/ko/gift?code=ULBBS93Q1I7R"
+      ],
+      "post_url": "https://www.youtube.com/post/UgkxuYE3KfbfSfFgzYIXnkp-KPMmmLggc-y3",
+      "text": "[원신] 찌꺼기가 와따\n🔹ULBBS93Q1I7R https://genshin.hoyoverse.com/ko/gift?code=ULBBS93Q1I7R\n✔원신, 스타레일, 젠레스 리딤코드 이벤트 소식은 흐구구구 채널 구독! - 커뮤니티 탭에서 확인!",
+      "published_at": "2026-12-17T08:54:47.375888+00:00",
+      "detected_at": "2026-12-17T12:42:29.879741+00:00",
+      "redeemed": false,
+      "redeemed_at": null
+    },
     {
       "id": "https://www.youtube.com/post/UgkxL4P90fcwxzmUgv8vg_u3Zug9fX912lCr",
       "game": "원신",
