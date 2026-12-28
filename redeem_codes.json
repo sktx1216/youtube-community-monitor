@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T00:48:02.279416+00:00",
+  "updated_at": "2026-12-28T11:01:16.066217+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/post/UgkxlfR9AmpRxMGmJV5TR4NHBFMAxXHMJCcf",
+      "game": "원신",
+      "codes": [
+        "HAPPYNEWYEAR"
+      ],
+      "links": [
+        "https://genshin.hoyoverse.com/ko/gift?code=HAPPYNEWYEAR"
+      ],
+      "post_url": "https://www.youtube.com/post/UgkxlfR9AmpRxMGmJV5TR4NHBFMAxXHMJCcf",
+      "text": "[원신] 음식 추가된 찌꺼기\n🔹HAPPYNEWYEAR https://genshin.hoyoverse.com/ko/gift?code=HAPPYNEWYEAR\n✔원신, 스타레일, 젠레스 리딤코드 이벤트 소식은 흐구구구 채널 구독! - 커뮤니티 탭에서 확인!",
+      "published_at": "2026-12-28T03:58:08.819646+00:00",
+      "detected_at": "2026-12-28T11:01:16.066174+00:00",
+      "redeemed": false,
+      "redeemed_at": null
+    },
     {
       "id": "https://www.youtube.com/post/Ugkx__kPOQaTWh97bk9T12thYYhqismrUNtC",
       "game": "스타레일",
