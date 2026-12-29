@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T06:36:52.895227+00:00",
+  "updated_at": "2026-12-29T17:02:37.667577+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/post/Ugkx23FrJkn-B5Jiz92-2Tzd5Wv4hX5N5N0o",
+      "game": "원신",
+      "codes": [
+        "Tsaritsa"
+      ],
+      "links": [
+        "https://genshin.hoyoverse.com/ko/gift?code=Tsaritsa"
+      ],
+      "post_url": "https://www.youtube.com/post/Ugkx23FrJkn-B5Jiz92-2Tzd5Wv4hX5N5N0o",
+      "text": "[원신] 맛있는 짜리짜쟝 리딤\n🔸Tsaritsa https://genshin.hoyoverse.com/ko/gift?code=Tsaritsa\n✔원신, 스타레일, 젠레스 리딤코드 이벤트 소식은 흐구구구 채널 구독! - 커뮤니티 탭에서 확인!",
+      "published_at": "2026-12-29T06:36:54.952310+00:00",
+      "detected_at": "2026-12-29T17:02:37.667539+00:00",
+      "redeemed": false,
+      "redeemed_at": null
+    },
     {
       "id": "https://www.youtube.com/post/UgkxlfR9AmpRxMGmJV5TR4NHBFMAxXHMJCcf",
       "game": "원신",
